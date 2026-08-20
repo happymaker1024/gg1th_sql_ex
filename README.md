@@ -1,21 +1,21 @@
 # Ubuntu/WSL에서 SQLite3 DB 사용하기
 
-## SQL 설치
+## SQLite3 설치
 ```
 sudo apt update
 sudo apt install sqlite3
 sqlite3 --version
 ```
 
-## SQLite3 shell 실행, DB만들기
+## 작업 폴더 생성 및 이동
 ```
 mkdir sql_study
 cd sql_study
+```
 
+## SQLite3 shell 실행, DB만들기
+```
 sqlite3 study.db
-
-- 테이블 하나 만들기
-
 CREATE TABLE test (
     id INTEGER PRIMARY KEY,
     name TEXT
