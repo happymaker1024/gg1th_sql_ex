@@ -1,4 +1,4 @@
-# Ubuntu/WSL에서 DB 사용하기
+# Ubuntu/WSL에서 SQLite3 DB 사용하기
 
 ## SQL 설치
 ```
@@ -9,8 +9,8 @@ sqlite3 --version
 
 ## SQLite3 shell 실행, DB만들기
 ```
-mkdir sql-study
-cd sql-study
+mkdir sql_study
+cd sql_study
 
 sqlite3 study.db
 
@@ -22,7 +22,7 @@ CREATE TABLE test (
 );
 ```
 
-## cli shell 종료하기
+## SQLite3 shell 종료하기
 ```
 .quit
 ```
