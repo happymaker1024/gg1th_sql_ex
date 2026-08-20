@@ -1,7 +1,7 @@
 -- 단축키 설정 
 -- Ctrl + K, Ctrl + S
 -- SQLite : Run Query를 검색하고 원하는 단축키를 지정하면 된다.
--- 일반적으로 : Ctrl + Enter
+-- 등록 단축키 : shit + Enter
 
 DROP TABLE IF EXISTS students;
 
